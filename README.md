@@ -1,4 +1,4 @@
-# UiPath – Web Scraping Workflow
+# UiPath - Web Scraping Workflow
 
 This repository contains a simple **UiPath workflow** that demonstrates:
 - **Extracting structured data** from a website automatically
